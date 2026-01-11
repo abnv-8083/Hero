@@ -1,0 +1,8 @@
+/* Resetting default styles to allow full-screen custom theme */
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  max-width: none;
+  text-align: left;
+}
